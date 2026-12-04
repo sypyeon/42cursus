@@ -2,7 +2,7 @@
 
 # 42cursus
 
-Individual projects from the 42 Seoul curriculum. All written solo.
+Individual projects from the 42 Gyeongsan curriculum. All written solo.
 
 ## Projects
 
